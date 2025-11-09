@@ -1,16 +1,85 @@
-# React + Vite
+# 🧾 CV Builder App (React + Tailwind CSS)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple, interactive **CV Builder** built with **React** and **Tailwind CSS**.  
+Users can add, edit, and display their **personal**, **educational**, and **professional** experience.
 
-Currently, two official plugins are available:
+---
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 Features
 
-## React Compiler
+- ✏️ **Editable sections** for:
+  - General Information (name, email, phone)
+  - Educational Experience (school, title, date)
+  - Practical Experience (company, position, responsibilities, dates)
+- 📄 **Submit mode** displays formatted CV data
+- 🔁 **Edit mode** restores input fields with saved values
+- 💾 Uses **React state & props**
+- 🎨 Styled with **Tailwind CSS** for a modern UI
+- 🌍 Easy to deploy (Netlify / Vercel / GitHub Pages)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+---
 
-## Expanding the ESLint configuration
+## 🧱 Project Structure
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```
+
+src/
+├── components/
+│   ├── CVApp.jsx
+│   ├── Education.jsx
+│   ├── Experience.jsx
+│   └── GeneralInfo.jsx
+├── App.jsx
+├── main.jsx
+└── index.css
+
+```
+
+---
+
+## ⚙️ Setup Instructions
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/kaziarman23/odin-cv-application.git
+cd odin-cv-application
+```
+
+### 2. Install dependencies
+
+```bash
+npm install
+```
+
+### 3. Run the app locally
+
+```bash
+npm run dev
+```
+
+---
+
+## 🧠 Concepts Practiced
+
+- React state management with `useState`
+- Conditional rendering
+- Form handling
+- Component-based structure
+- Tailwind utility-first styling
+
+---
+
+## 💡 Future Improvements
+
+- Add a **Preview CV Mode**
+- Enable **multiple education or job entries**
+- Add **print/export to PDF** feature
+- Improve **responsive layout**
+
+---
+
+## 🧑‍💻 Author
+
+**kazi Arman**
+[GitHub](https://github.com/kaziarman23) • [Email](Kaziarman@proton.me)
